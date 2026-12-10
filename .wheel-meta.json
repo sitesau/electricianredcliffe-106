@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1177,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-106",
+  "project": "electrical-repairs-redcliffe-pros-and-cons-14aae279f96daead947d",
+  "parent_t1_ref": "electricianredcliffe-152",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical repairs redcliffe pros and cons",
+  "intended_url": "http://electrical-repairs-redcliffe-pros-and-cons-14aae279f96daead947d.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "d537b47f1513ea03",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/electrical-repairs-redcliffe-9492ebc3586b30494913edbcf6e7a1171f/",
+      "anchor": "this electrical repairs redcliffe guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
